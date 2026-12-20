@@ -1,0 +1,23 @@
+node_modules/
+cdk.out/
+infra/cdk-outputs.json
+frontend/dist/
+frontend/.env
+backend/.env
+*.log
+.DS_Store
+
+# TypeScript build metadata and local environment variants
+*.tsbuildinfo
+.env.local
+.env.*.local
+
+# Local deployment outputs and credentials
+*.zip
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+
+cdk.out-*/
